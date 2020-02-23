@@ -1,0 +1,28 @@
+## Feature breakdown view
+- User account
+  - No stored password (medium.com style)
+  - login via Facebook
+- Stock
+  - List page with list and grid view. 
+    - sort by quantity, type, name, edited - all asc and desc
+  - Remove stock
+  - Add stocks
+    - Name
+    - Color (from predefined or custom)
+    - type (c-41, bw, etc.)
+    - quantity
+  - Edit quantity
+- Rolls
+  - List page with list and grid view
+    - sort by stock, type, name , start date, end date etc.
+    - filter on current (default), finished, lab, metadata, imported
+  - Add Roll
+    - roll no. (auto?)
+    - stock (decrease quantity?)
+    - meter
+    - push/pull
+    - start date (default today)
+    - end date (default empty)
+  - Remove Roll - **Extra validation by entering the roll number**
+  - Edit roll
+    - Quickly add note (default timestamps today)
