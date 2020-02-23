@@ -4,18 +4,21 @@
   - login via Facebook
 - Stock
   - List page with list and grid view. 
-    - sort by quantity, type, name, edited - all asc and desc
-  - Remove stock
-  - Add stocks
-    - Name
-    - Color (from predefined or custom)
-    - type (c-41, bw, etc.)
-    - quantity
-  - Edit quantity
+     - sort by quantity, type, name, edited - all asc and desc
+     - Remove stock
+     - Add stocks
+         - Name
+         - Color (from predefined or custom)
+         - type (c-41, bw, etc.)
+         - quantity
+         - Edit quantity
+  - Detail page
+     - 
 - Rolls
   - List page with list and grid view
     - sort by stock, type, name , start date, end date etc.
-    - filter on current (default), finished, lab, metadata, imported
+    - filter on States (Loaded (default), Ready for lab, Sent to lab, Awaiting metadata, Imported)
+    - Search (fields?)
   - Add Roll
     - roll no. (auto?)
     - stock (decrease quantity?)
@@ -23,6 +26,8 @@
     - push/pull
     - start date (default today)
     - end date (default empty)
+    - notes
   - Remove Roll - **Extra validation by entering the roll number**
   - Edit roll
     - Quickly add note (default timestamps today)
+    - Quickly transition State
