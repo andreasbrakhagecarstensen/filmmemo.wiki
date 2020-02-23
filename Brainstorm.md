@@ -13,8 +13,8 @@
          - quantity
          - Edit quantity
     - Detail page
-     - All attributes with edit functionality
-     - list all rolls shot (or link to filter)
+      - All attributes with edit functionality
+      - list all rolls shot (or link to filter)
 - Rolls
   - List page with list and grid view
     - sort by stock, type, name , start date, end date etc.
