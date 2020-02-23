@@ -3,7 +3,7 @@
   - No stored password (medium.com style)
   - login via Facebook
 - Stock
-    - List page with list and grid view. 
+    - List page with list and grid view.
         - sort by quantity, type, name, edited - all asc and desc
         - Remove stock
         - Add stocks
@@ -17,9 +17,9 @@
   - list all rols shot (or link to filter)
 - Rolls
   - List page with list and grid view
-        - sort by stock, type, name , start date, end date etc.
-        - filter on States (Loaded (default), Ready for lab, Sent to lab, Awaiting metadata, Imported)
-        - Search (fields?)
+    - sort by stock, type, name , start date, end date etc.
+    - filter on States (Loaded (default), Ready for lab, Sent to lab, Awaiting metadata, Imported)
+    - Search (fields?)
     - Add Roll
         - roll no. (auto?)
         - stock (decrease quantity?)
@@ -29,6 +29,6 @@
         - end date (default empty)
         - notes
   - Remove Roll - **Extra validation by entering the roll number**
-    - Edit roll
-        - Quickly add note (default timestamps today)
-        - Quickly transition State
+  - Edit roll
+    - Quickly add note (default timestamps today)
+    - Quickly transition State
