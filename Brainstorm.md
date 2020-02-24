@@ -1,8 +1,8 @@
-## Feature breakdown view
-- User account
+# Feature breakdown view
+- User account (V1)
   - No stored password (medium.com style)
   - login via Facebook
-- Stock
+- Stock (V1)
     - List page with list and grid view.
         - sort by quantity, type, name, edited - all asc and desc
         - Remove stock
@@ -15,7 +15,7 @@
     - Detail page
       - All attributes with edit functionality
       - list all rolls shot (or link to filter)
-- Rolls
+- Rolls (V2)
   - List page with list and grid view
     - sort by stock, type, name , start date, end date etc.
     - filter on States (Loaded (default), Ready for lab, Sent to lab, Awaiting metadata, Imported)
@@ -32,3 +32,7 @@
   - Edit roll
     - Quickly add note (default timestamps today)
     - Quickly transition State
+- Cheat Sheets (V3)
+  - master /detail vieew
+  - add/remove/edit view
+  - link on Stock detail page to cheatsheets
