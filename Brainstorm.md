@@ -12,7 +12,7 @@
           - format (120, 35mm)
           - type (c-41, bw, etc.)
           - quantity
-         - Edit quantity
+        - Edit quantity
     - Detail page
       - All attributes with edit functionality
       - list all rolls shot (or link to filter)
