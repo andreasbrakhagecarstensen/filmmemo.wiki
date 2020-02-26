@@ -9,6 +9,7 @@
         - Add stocks
           - Name
           - Color (from predefined or custom)
+          - format (120, 35mm)
           - type (c-41, bw, etc.)
           - quantity
          - Edit quantity
