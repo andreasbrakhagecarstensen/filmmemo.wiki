@@ -7,10 +7,10 @@
         - sort by quantity, type, name, edited - all asc and desc
         - Remove stock
         - Add stocks
-            - Name
-         - Color (from predefined or custom)
-         - type (c-41, bw, etc.)
-         - quantity
+          - Name
+          - Color (from predefined or custom)
+          - type (c-41, bw, etc.)
+          - quantity
          - Edit quantity
     - Detail page
       - All attributes with edit functionality
